@@ -1,0 +1,24 @@
+{
+  "2206.00225v1": {
+    "title": "Can Artificial Intelligence Transform DevOps?",
+    "authors": [
+      "Mamdouh Alenezi",
+      "Mohammad Zarour",
+      "Mohammad Akour"
+    ],
+    "summary": "DevOps and Artificial Intelligence (AI) are interconnected with each other.\nDevOps is a business-driven approach to providing quickly delivered quality\nsoftware, and AI is the technology that can be used in the system to enhance\nits functionality. So, DevOps teams can use AI to test, code, release, monitor,\nand improve the system. Through AI, the automation process delivered by DevOps\ncould be improved efficiently. This study aims to explore how AI can transform\nDevOps. The research is useful in terms of facilitating software developers and\nbusinesses to assess the importance of AI in DevOps. The study has practical\nimplications as it elaborates on how AI transforms DevOps and in what way it\ncan support businesses in their business.",
+    "pdf_url": "http://arxiv.org/pdf/2206.00225v1",
+    "published": "2022-06-01"
+  },
+  "2505.08493v2": {
+    "title": "BizChat: Scaffolding AI-Powered Business Planning for Small Business Owners Across Digital Skill Levels",
+    "authors": [
+      "Quentin Romero Lauro",
+      "Aakash Gautam",
+      "Yasmine Kotturi"
+    ],
+    "summary": "Generative AI can help small business owners automate tasks, increase\nefficiency, and improve their bottom line. However, despite the seemingly\nintuitive design of systems like ChatGPT, significant barriers remain for those\nless comfortable with technology. To address these disparities, prior work\nhighlights accessory skills -- beyond prompt engineering -- users must master\nto successfully adopt generative AI including keyboard shortcuts, editing\nskills, file conversions, and browser literacy. Building on a design workshop\nseries and 15 interviews with small businesses, we introduce BizChat, a large\nlanguage model (LLM)-powered web application that helps business owners across\ndigital skills levels write their business plan -- an essential but often\nneglected document. To do so, BizChat's interface embodies three design\nconsiderations inspired by learning sciences: ensuring accessibility to users\nwith less digital skills while maintaining extensibility to power users\n(\"low-floor-high-ceiling\"), providing in situ micro-learning to support\nentrepreneurial education (\"just-in-time learning\"), and framing interaction\naround business activities (\"contextualized technology introduction\"). We\nconclude with plans for a future BizChat deployment.",
+    "pdf_url": "http://arxiv.org/pdf/2505.08493v2",
+    "published": "2025-05-13"
+  }
+}
